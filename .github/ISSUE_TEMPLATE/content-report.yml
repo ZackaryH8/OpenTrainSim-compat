@@ -1,0 +1,90 @@
+name: Train, route or scenario report
+description: Say how well an add-on works in OpenTrainSim
+title: "[Add-on name]"
+labels: ["compat: unconfirmed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One add-on per report. Please [search first](https://github.com/ZackaryH8/OpenTrainSim-compat/issues?q=is%3Aissue): if it is already listed, comment there instead.
+
+        **Do not upload game or add-on files** (models, textures, sounds, blueprints, scripts, `.ap` archives). Screenshots are fine.
+  - type: input
+    id: name
+    attributes:
+      label: Add-on name
+      description: As the shop or download page gives it. Put it in the title too.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Train
+        - Route
+        - Scenario
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where is it from?
+      description: A link to its Steam, Workshop or publisher page, or "comes with the game".
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Folder
+      description: Where it is inside your RailWorks folder, if you know.
+      placeholder: Assets/DTG/Class375Pack01
+  - type: dropdown
+    id: status
+    attributes:
+      label: How well does it work?
+      options:
+        - Won't load, or crashes
+        - Appears, but can't be driven or used properly
+        - Usable, with faults I can see or hear
+        - No differences from the original that I noticed
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: OpenTrainSim build
+      description: The build number shown in the menu, or the commit if you built it yourself.
+      placeholder: Build 2
+    validations:
+      required: true
+  - type: textarea
+    id: faults
+    attributes:
+      label: What happens?
+      description: What you did, what went wrong, and what Train Simulator Classic does instead. If it works well, say what you tried.
+      placeholder: |
+        Route, scenario and train I used:
+
+        1. The doors don't open at platforms. In the original, T opens them.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or messages
+      description: Pictures from both simulators help most. If you ran it from a terminal, paste what it printed, but remove your user name from any paths.
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and graphics card
+      placeholder: Windows 11, RTX 3060
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I searched for this add-on and it is not already listed
+          required: true
+        - label: I have not attached any game or add-on files
+          required: true

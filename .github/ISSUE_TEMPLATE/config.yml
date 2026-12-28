@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problem not tied to one add-on
+    url: https://github.com/ZackaryH8/OpenTrainSim/issues/new/choose
+    about: Menus, settings, installing, or faults with everything you try. Report these in the main repository.
