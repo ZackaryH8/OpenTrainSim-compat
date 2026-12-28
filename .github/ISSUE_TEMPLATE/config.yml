@@ -3,3 +3,6 @@ contact_links:
   - name: Problem not tied to one add-on
     url: https://github.com/ZackaryH8/OpenTrainSim/issues/new/choose
     about: Menus, settings, installing, or faults with everything you try. Report these in the main repository.
+  - name: Question or chat
+    url: https://discord.gg/9tQWc7UnmR
+    about: Ask on Discord if you need help, or are not sure what to report.

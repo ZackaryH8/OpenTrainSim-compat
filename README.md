@@ -6,6 +6,8 @@ covers one add-on: what works, what doesn't, and in which build. There is no cod
 
 This project is not affiliated with or endorsed by Dovetail Games or any add-on publisher.
 
+Questions and chat: [Discord](https://discord.gg/9tQWc7UnmR)
+
 ## Report an add-on
 
 1. [Search](https://github.com/ZackaryH8/OpenTrainSim-compat/issues?q=is%3Aissue) for it by name, closed issues too.
